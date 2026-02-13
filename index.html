@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="zyrus marc- Developer |Backender | WebDesign">
+    <meta name="keywords" content="Portfolio, Developer, Web Development, Full Stack">
+    <title>@zyrusmarcdev - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Instagram-like Header -->
+    <header class="instagram-header">
+        <div class="header-container">
+            <div class="logo">devfolio</div>
+            <div class="header-icons">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <a href="#" class="icon-link">❤️</a>
+                <a href="#" class="icon-link">💬</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Profile Section -->
+    <section class="profile-section">
+        <div class="profile-container">
+            <!-- Profile Header -->
+            <div class="profile-header">
+                <div class="profile-pic-container">
+                    <img src="Image2.jpg" alt="Zyrus Marc P. Roca" class="profile-pic">
+                </div>
+                <div class="profile-info">
+                    <div class="profile-username-row">
+                        <h1 class="profile-username">zyrusmarcdev</h1>
+                        <span class="verify-badge">✓</span>
+                    </div>
+                    <div class="profile-stats">
+                        <div class="stat">
+                            <span class="stat-number">5</span>
+                            <span class="stat-label">Posts</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">2.1K</span>
+                            <span class="stat-label">Followers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">180</span>
+                            <span class="stat-label">Following</span>
+                        </div>
+                    </div>
+                    <div class="profile-bio-section">
+                        <h2 class="profile-name">Zyrus Marc Punongbayan Roca</h2>
+                        <p class="profile-bio">💻 Developer | Backend Engineer | Web Designer</p>
+                        <p class="profile-bio">🎯 Building elegant solutions to complex problems</p>
+                        <p class="profile-bio">📍 Tagaytay City, Philippines</p>
+                        <p class="profile-bio">🔗 <a href="#" class="bio-link">View My Latest Project</a></p>
+                    </div>
+                    <div class="profile-buttons">
+                        <button class="btn-follow">Follow</button>
+                        <a href="#contact-tab" class="btn-message">Message</a>
+                        <div class="more-menu-container">
+                            <button class="btn-more" id="moreMenuBtn">⋮</button>
+                            <div class="more-menu" id="moreMenu">
+                                <a href="#" class="menu-item" id="linkProfile">
+                                    <span class="menu-icon">🔗</span>
+                                    <span>Link Profile</span>
+                                </a>
+                                <a href="#" class="menu-item" id="shareProfile">
+                                    <span class="menu-icon">📤</span>
+                                    <span>Share Profile</span>
+                                </a>
+                                <a href="#" class="menu-item" id="notification">
+                                    <span class="menu-icon">🔔</span>
+                                    <span>Notification</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- About Section -->
+            <div class="about-section">
+                <h3>About</h3>
+                <p>With 2+ years of experience in full-stack web development, I'm passionate about building elegant solutions to complex problems. I specialize in creating responsive, user-friendly interfaces combined with robust and scalable backend systems.</p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-badge">2+</div>
+                        <div class="stat-badge-label">Years Experience</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-badge">5+</div>
+                        <div class="stat-badge-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-badge">100%</div>
+                        <div class="stat-badge-label">Client Satisfaction</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tabs -->
+            <div class="profile-tabs">
+                <div class="tab active" data-tab="posts">
+                    <svg viewBox="0 0 24 24" fill="currentColor" class="tab-icon">
+                        <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>
+                    </svg>
+                </div>
+                <div class="tab" data-tab="skills">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="tab-icon">
+                        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                    </svg>
+                </div>
+                <div class="tab" data-tab="contact">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="tab-icon">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Posts Grid - Posts Tab -->
+            <div class="tab-content active" id="posts-tab">
+                <div class="posts-grid">
+                    <!-- Post 1 -->
+                    <div class="post-card">
+                        <div class="post-image" style="background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);">
+                            <div class="post-overlay">
+                                <span class="post-engagement">❤️ 124</span>
+                            </div>
+                        </div>
+                        <div class="post-info">
+                            <h4>E-Commerce Platform</h4>
+                            <p class="post-caption">Full-featured e-commerce with React, Node.js & Stripe payment</p>
+                        </div>
+                    </div>
+
+                    <!-- Post 2 -->
+                    <div class="post-card">
+                        <div class="post-image" style="background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);">
+                            <div class="post-overlay">
+                                <span class="post-engagement">❤️ 98</span>
+                            </div>
+                        </div>
+                        <div class="post-info">
+                            <h4>Task Management App</h4>
+                            <p class="post-caption">Real-time collaboration with Vue.js & Firebase</p>
+                        </div>
+                    </div>
+
+                    <!-- Post 3 -->
+                    <div class="post-card">
+                        <div class="post-image" style="background: linear-gradient(135deg, #10b981 0%, #059669 100%);">
+                            <div class="post-overlay">
+                                <span class="post-engagement">❤️ 156</span>
+                            </div>
+                        </div>
+                        <div class="post-info">
+                            <h4>Weather Dashboard</h4>
+                            <p class="post-caption">Real-time weather app with interactive maps</p>
+                        </div>
+                    </div>
+
+                    <!-- Post 4 -->
+                    <div class="post-card">
+                        <div class="post-image" style="background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%);">
+                            <div class="post-overlay">
+                                <span class="post-engagement">❤️ 87</span>
+                            </div>
+                        </div>
+                        <div class="post-info">
+                            <h4>Social Media Analytics</h4>
+                            <p class="post-caption">Data visualization dashboard for social metrics</p>
+                        </div>
+                    </div>
+
+                    <!-- Post 5 -->
+                    <div class="post-card">
+                        <div class="post-image" style="background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);">
+                            <div class="post-overlay">
+                                <span class="post-engagement">❤️ 112</span>
+                            </div>
+                        </div>
+                        <div class="post-info">
+                            <h4>Portfolio Website</h4>
+                            <p class="post-caption">Modern portfolio showcase with smooth animations</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills Tab -->
+            <div class="tab-content" id="skills-tab">
+                <div class="skills-section">
+                    <div class="skill-category">
+                        <h3>Frontend</h3>
+                        <div class="skills-list">
+                            <span class="skill-tag">React.js</span>
+                            <span class="skill-tag">Vue.js</span>
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">Tailwind CSS</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Backend</h3>
+                        <div class="skills-list">
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">Express.js</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">PostgreSQL</span>
+                            <span class="skill-tag">MongoDB</span>
+                            <span class="skill-tag">GraphQL</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Tools & DevOps</h3>
+                        <div class="skills-list">
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">AWS</span>
+                            <span class="skill-tag">CI/CD</span>
+                            <span class="skill-tag">Webpack</span>
+                            <span class="skill-tag">Testing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Tab -->
+            <div class="tab-content" id="contact-tab">
+                <div class="contact-section">
+                    <h3>Let's Connect for Interview & Orientation</h3>
+                    <p class="contact-subtitle">Send me a message if you're interested in discussing an interview opportunity, orientation program, or any collaboration!</p>
+                    <div class="contact-links">
+                        <a href="mailto:zyrus.roca@gmail.com" class="contact-link">📧 zyrus.roca@gmail.com</a>
+                        <a href="tel:+639568224655" class="contact-link">📱 +63 956 822 4655</a>
+                        <a href="https://www.linkedin.com/in/zyrus-marc-punongbayan-2b75861bb/" target="_blank" class="contact-link">💼 LinkedIn Profile</a>
+                        <a href="#" class="contact-link">🐙 GitHub</a>
+                    </div>
+                    <div class="contact-form">
+                        <h4>Send me a message</h4>
+                        <form>
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="email" placeholder="Your Email" required>
+                            <select required>
+                                <option value="">Select Purpose of Contact</option>
+                                <option value="interview">🎯 Interview Opportunity</option>
+                                <option value="orientation">🎓 Orientation Program</option>
+                                <option value="collaboration">🤝 Collaboration</option>
+                                <option value="freelance">💻 Freelance Project</option>
+                                <option value="other">📝 Other</option>
+                            </select>
+                            <textarea placeholder="Tell me about the opportunity or why you'd like to connect..." required></textarea>
+                            <button type="submit" class="btn-send">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="instagram-footer">
+        <div class="footer-links">
+            <a href="#">About</a>
+            <a href="#">Help</a>
+            <a href="#">API</a>
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+        </div>
+        <p>&copy; 2026 Zyrus Marc Roca. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-wrapper">
+                <div class="about-image-section">
+                    <div class="about-image">
+                        <img src="Image2.jpg" alt="Zyrus Marc P. Roca">
+                        <div class="image-badge"> Zyrus Marc</div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <div class="about-intro">
+                        <p>With 2+ years of experience in stack web development, I'm passionate about building elegant solutions to complex problems. I specialize in creating responsive, user-friendly interfaces combined with robust and scalable backend systems.</p>
+                    </div>
+                    <div class="about-details">
+                        <p>My approach focuses on understanding client needs and delivering solutions that exceed expectations. I'm continuously learning new technologies and best practices in web development. When I'm not coding, you'll find me contributing to open-source projects, mentoring junior developers, or exploring emerging technologies in the tech community.</p>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">2+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">5+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Client Satisfaction</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="projects-bg-pattern">
+            <div class="code-bg code-bg-1">&lt;/&gt;</div>
+            <div class="code-bg code-bg-2">{ }</div>
+            <div class="code-bg code-bg-3">&lt; &gt;</div>
+            <div class="code-bg code-bg-4">;</div>
+            <div class="code-bg code-bg-5">=&gt;</div>
+        </div>
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-badge">Featured</div>
+                    <div class="project-image" style="background: linear-gradient(135deg, #0984e3 0%, #00b894 100%);"></div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>E-Commerce Platform</h3>
+                            <span class="project-icon">🛒</span>
+                        </div>
+                        <p>A full-featured e-commerce solution with advanced product catalog, intelligent shopping cart, secure payment gateway integration, and comprehensive admin dashboard for inventory management.</p>
+                        <div class="project-tags">
+                            <span>React.js</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                            <span>Stripe</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link">View Project →</a>
+                            <a href="#" class="link">GitHub →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #6c5ce7 0%, #fd79a8 100%);"></div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>Task Management App</h3>
+                            <span class="project-icon">✓</span>
+                        </div>
+                        <p>A collaborative task management application featuring real-time updates, team collaboration tools, progress tracking, deadline management, and automated notifications for seamless team coordination.</p>
+                        <div class="project-tags">
+                            <span>Vue.js</span>
+                            <span>Firebase</span>
+                            <span>Tailwind CSS</span>
+                            <span>WebSocket</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link">View Project →</a>
+                            <a href="#" class="link">GitHub →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #00b894 0%, #0984e3 100%);"></div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3>Weather Dashboard</h3>
+                            <span class="project-icon">🌤️</span>
+                        </div>
+                        <p>A beautiful real-time weather application with detailed forecasts, interactive weather maps, location-based services, historical weather data visualization, and personalized weather alerts.</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>OpenWeather API</span>
+                            <span>Chart.js</span>
+                            <span>Geolocation</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="link">View Project →</a>
+                            <a href="#" class="link">GitHub →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="skills-bg-pattern">
+            <svg class="skill-icon icon-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+            </svg>
+            <svg class="skill-icon icon-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <polyline points="10 18 4 12 10 6"></polyline>
+                <polyline points="14 6 20 12 14 18"></polyline>
+            </svg>
+            <svg class="skill-icon icon-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="9"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            <svg class="skill-icon icon-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 2v20M2 12h20"></path>
+            </svg>
+        </div>
+        <div class="container">
+            <h2>Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Frontend Development</h3>
+                    <ul>
+                        <li>React.js & React Hooks</li>
+                        <li>Vue.js & Vuex</li>
+                        <li>HTML5 & CSS3</li>
+                        <li>JavaScript ES6+</li>
+                        <li>Tailwind CSS & Bootstrap</li>
+                        <li>Responsive Design</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend Development</h3>
+                    <ul>
+                        <li>Node.js & Express.js</li>
+                        <li>Python & Django</li>
+                        <li>RESTful APIs</li>
+                        <li>PostgreSQL & MySQL</li>
+                        <li>MongoDB & Firebase</li>
+                        <li>GraphQL</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Deployment</h3>
+                    <ul>
+                        <li>Git & GitHub</li>
+                        <li>Docker & Kubernetes</li>
+                        <li>AWS & Heroku</li>
+                        <li>CI/CD Pipelines</li>
+                        <li>Webpack & Babel</li>
+                        <li>Testing & Debugging</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Let's Work Together</h2>
+            <p class="contact-intro">I'm always excited to hear about new projects and opportunities. Feel free to reach out!</p>
+            <div class="contact-content">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Tell me about your project or inquiry..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h4>📧 Email</h4>
+                        <p><a href="mailto:zyrus.roca@gmail.com.com">zyrus.roca@gmail.com.com</a></p>
+                    </div>
+                    <div class="info-item">
+                        <h4>📱 Phone</h4>
+                        <p><a href="tel:Ph + 63956882466">+639568224655</a></p>
+                    </div>
+                    <div class="info-item">
+                        <h4>📍 Location</h4>
+                        <p><a href="https://www.google.com/maps/place/Maitim+2nd+East,+Tagaytay+City,+Cavite/@14.1282492,120.9514758,16z/data=!3m1!4b1!4m6!3m5!1s0x33bd79dc30d21377:0xcd400a8d3d4a6a20!8m2!3d14.1271268!4d120.9575153!16s%2Fg%2F11b7cbm6cb?entry=ttu&g_ep=EgoyMDI2MDEyMS4wIKXMDSoASAFQAw%3D%3D" target="_blank">Maitim 2nd East, Tagaytay City</a></p>
+                    </div>
+                    <div class="info-item">
+                        <h4>🔗 Connect</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link">GitHub</a>
+                            <a href="https://www.linkedin.com/in/zyrus-marc-punongbayan-2b75861bb/" target="_blank" class="social-link">LinkedIn</a>
+                            <a href="https://profile.indeed.com/?hl=en_PH&co=PH&from=gnav-homepage" target="_blank" class="social-link">Indeed</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <a href="https://www.linkedin.com/in/zyrus-marc-punongbayan-2b75861bb/" target="_blank" class="btn btn-primary">💼 Hire Me</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2023 Zyrus Marc Roca. Crafted with passion and precision.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
